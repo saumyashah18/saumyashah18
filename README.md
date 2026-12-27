@@ -1,109 +1,87 @@
 <div align="center">
 
-# Hello, Saumya Shah signing in. 👋
+<img src="assets/hero.svg" width="100%" alt="Saumya Shah, MSc Applied Data Science & AI, SRH Heidelberg. AI Intern at CLEF."/>
 
-**Final-year B.Sc. CS (Hons) · Ahmedabad University · Class of 2026**
-
-*Active Learner · Data science enthusiast · Bluiding Better and Better*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-saumyashah18-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/saumyashah18)
-[![GitHub](https://img.shields.io/badge/GitHub-SaumyaShah-181717?style=flat-square&logo=github)](https://github.com/saumyashah18)
-[![Email](https://img.shields.io/badge/Email-saumyaaashah.18@gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:saumyaaashah.18@gmail.com)
-[![Location](https://img.shields.io/badge/📍-Ahmedabad,_India-333?style=flat-square)]()
+<a href="https://www.linkedin.com/in/saumyashah18/"><img src="assets/btn-linkedin.svg" width="206" alt="linkedin"/></a><a href="mailto:saumyaaashah.18@gmail.com"><img src="assets/btn-email.svg" width="206" alt="email"/></a><a href="https://github.com/saumyashah18?tab=repositories"><img src="assets/btn-github.svg" width="206" alt="github"/></a><a href="https://github.com/saumyashah18/saumyashah18/issues/new?title=Hey+Samzz"><img src="assets/btn-ask.svg" width="206" alt="ask"/></a>
 
 </div>
 
----
+## 🕹️ Projects
 
-## 🧠 What I'm Building Right Now
+<p align="center">
+<a href="https://github.com/saumyashah18/Edurank"><img src="assets/c1.svg" width="49%" alt="AIssociate"/></a>
+<a href="https://github.com/saumyashah18/BhoomiSetu-A-Blockchain-Based-Unified-Land-Registry-Platform"><img src="assets/c2.svg" width="49%" alt="BhoomiSetu"/></a>
+<a href="https://github.com/suryaraj09/Perform-IQ"><img src="assets/c3.svg" width="49%" alt="PerformIQ"/></a>
+<img src="assets/c4.svg" width="49%" alt="SportNearMe"/>
+<img src="assets/c5.svg" width="49%" alt="Traffic Vision"/>
+<a href="https://drive.google.com/drive/folders/1QTiX2Kqp_jENcCEhtsqeevM7CP1AbwfW?usp=sharing"><img src="assets/c6.svg" width="49%" alt="CDN Research"/></a>
+</p>
 
-At **CLEF (Centre for Learning Futures), Ahmedabad University**, I'm co-developing **AIssociate** — an in-house AI assessment platform built on a custom **GraphRAG pipeline**, FAISS vector indexing, and Gemini Pro.
+<details>
+<summary><code>▶ run aissociate</code> — assessments that adapt to how you think</summary>
+<br>
 
-It replaces expensive SaaS EdTech tools, integrates natively with the university's LMS and Safe Exam Browser, and actually adapts to how a student is thinking — not just what they answer. Already piloted in a live mid-semester assessment with real teachers and students at AU.
+<img src="assets/aissociate.svg" width="100%" alt="Course pack, chunking, retrieval, question, Socratic follow-up" />
 
----
+Teachers upload a course pack and share a link. Students get questions that follow their reasoning, not a fixed list. We piloted it in a real mid-sem at Ahmedabad University.
 
-## 🚀 Projects
+Hierarchical chunking by chapter and concept, a GraphQL syllabus picker that maps links across chapters, and Socratic follow-ups that spot concept gaps. Teachers can embed it in any LMS with a link.
 
-### 🏆 BhoomiSetu — *3rd Prize, National Hackathon @ IIT Gandhinagar*
-> Hybrid blockchain land registry — built for real governance.
+`Python` `LangChain` `Gemini 2.0` `Claude Opus` `FAISS` · [code](https://github.com/saumyashah18/Edurank)
 
-`Hyperledger Fabric` `Ethereum / Web3.js` `Node.js` `TypeScript` `Leaflet.js` `GeoJSON` `IPFS`
+</details>
 
-- **Hyperledger Fabric** for authoritative land governance + **Ethereum** for public cryptographic proof
-- Smart-contract workflows for registration, ownership transfer, inheritance, partition & apartment management
-- Cadastral maps (Leaflet + GeoJSON) linked to blockchain records via **ULPIN**
-- **Bhoomika** — RAG-based virtual assistant for conversational land record queries
+<details>
+<summary><code>▶ run bhoomisetu</code> — land records on two blockchains 🏆</summary>
+<br>
 
----
+<img src="assets/bhoomisetu.svg" width="100%" alt="Register, approve, record on Hyperledger, prove on Ethereum, map" />
 
-### 🎓 AIssociate *(Active — CLEF, Ahmedabad University)*
-> Adaptive AI assessments that think like a teacher.
+Registration, transfer, inheritance and partition, with a RAG assistant called Bhoomika to answer questions. It won 3rd prize at a national blockchain hackathon at IIT Gandhinagar.
 
-`Python` `LangChain` `Gemini Pro` `FAISS` `GraphRAG` `RAG`
+`Hyperledger Fabric` `Web3.js` `TypeScript` `IPFS` · [demo](https://drive.google.com/drive/folders/1VKp6QP46RCq9D3qLWFh24zOuLq5E8z5B?usp=sharing) · [code](https://github.com/saumyashah18/BhoomiSetu-A-Blockchain-Based-Unified-Land-Registry-Platform)
 
-- Hierarchical chunking strategy (small / medium / large) + knowledge-graph retrieval for pedagogically grounded question generation
-- Faculty preview interface — upload course packs, fine-tune system instructions, upvote/downvote questions before publishing
-- Student-side AI dialogue that adapts in real time, identifies conceptual gaps, and encourages reasoning over rote recall
+</details>
 
----
+<details>
+<summary><code>▶ run performiq</code> — turning retail performance into a fair score</summary>
+<br>
 
-### 📊 PerformIQ
-> Workforce analytics — because "productivity" deserves a real formula.
+<img src="assets/performiq.svg" width="100%" alt="Geofenced check-in, eight metrics, normalisation, score, gamification" />
 
-`React` `Tailwind CSS` `Node.js` `Express.js` `SQLite` `Python` `pandas` `sklearn` `scipy` `Firebase Auth`
+A productivity index across eight metrics, normalised so departments compare fairly, plus geofenced attendance (Haversine + PWA), live manager alerts over SSE, K-Means segmentation and a leaderboard.
 
-- Weighted **Productivity Index (0–100)** across 8 metrics: Revenue vs. Target, Basket Performance, CV-based Stability Index, regression-based Growth Trend — with department-level normalization
-- **Geofenced attendance** using Browser Geolocation API + Haversine formula + PWA service worker (silent 30-min background checks)
-- Real-time manager alerts via **SSE**, K-Means clustering for performance segmentation
-- Gamification engine: XP, levels, badges, live leaderboard
+`React` `Node.js` `SQLite` `scikit-learn` · [demo](https://drive.google.com/drive/folders/1Wo9shSgPNNG5JWFt2j9ep1Wcqol-K6VY?usp=sharing) · [code](https://github.com/suryaraj09/Perform-IQ)
 
----
+</details>
 
-## 🛠️ Tech Stack
+## 🧗 The climb so far
+<img src="assets/journey.svg" width="100%" alt="Career timeline 2022 to 2026"/>
 
+<details>
+<summary><b>▶ what I did at each stop</b></summary>
+
+- **CLEF, AI Intern (Jan 2026 – present):** lead AIssociate, research AI in higher education, and brief faculty on new LLM and agent tools
+- **SoHo Dragon, Web Developer Intern (Jun – Aug 2025):** internal business apps, and SportNearMe on the MERN stack with role-based login and REST APIs
+- **Tuvoc Technologies, C++ & AI Intern (Jun – Jul 2024):** CNNs for vehicle traffic recognition
+- **Course Associate (Dec 2025 – present):** 3D printing for healthcare: lab sessions and mentoring
+- **Khoj Museum (Mar – Apr 2024):** 30 hours of art-based sessions for 40+ children
+
+</details>
+
+## 🏆 Wins
+- **3rd Prize**, National Blockchain Hackathon, Codeversity @ IIT Gandhinagar, 2026 · [proof](https://drive.google.com/drive/folders/1VKp6QP46RCq9D3qLWFh24zOuLq5E8z5B?usp=sharing)
+- Short film **Out of Syllabus**, selected for university screening (top 5 of 20), 2025 · [watch](https://drive.google.com/drive/folders/1zdSSPz32wb56Vs3Jh9awCuS2JkawlzZ5?usp=sharing)
+- **CDN research**, selected for End Semester Expo (top 5 of 25), 2025
+
+## 🌌 My commits, in 3D
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D chart of GitHub contributions, updated daily"/>
+
+### `$ pip list`
 ```
-Languages      │ Python · SQL · Java · C++ · JavaScript
-AI & LLM       │ RAG · GraphRAG · FAISS · Gemini API · LangChain · Prompt Engineering
-Data Science   │ Pandas · NumPy · Matplotlib · Scikit-learn · SciPy · EDA · CNN (Basics)
-Web Dev        │ React · Node.js · Express.js · MongoDB · Flutter · REST APIs · WebSockets
-Databases      │ MySQL · MongoDB · PostgreSQL · SQLite
-Blockchain     │ Hyperledger Fabric · Ethereum · Web3.js · IPFS
-Tools          │ Tableau · Git · GitHub
+ai      RAG · GraphRAG · FAISS · LangChain · Gemini API
+data    Python · SQL · Pandas · NumPy · scikit-learn · Tableau
+web     JavaScript · React · Node.js · Express · Flutter
+db      MySQL · MongoDB · PostgreSQL · SQLite
+chain   Hyperledger Fabric · Ethereum · IPFS
 ```
-
----
-
-## 🎯 Currently
-
-- 🔨 Co-developing **AIssociate** at CLEF — adaptive AI assessments for higher ed
-- 📚 Going deeper into **Data Science**, **LLM application stacks**, and **GraphRAG**
-- 🎓 Applying for **Master's programs in Data Science** (target: 2026)
-- 🤝 **Open to research / AI / Data Science roles starting mid-2026 in Ahmedabad**
-
----
-
-## ✨ Beyond Code
-
-- 🏆 **3rd Prize** — National Blockchain Hackathon, Codeversity @ IIT Gandhinagar (2026)
-- 🎬 Short film **"Out of Syllabus"** selected for university screening (Top 5 of 20, 2025)
-- 📡 **CDN Infrastructure research** selected for End Semester Expo (Top 5 of 25, 2025)
-- 🧑‍🏫 Course Associate for 3D Printing / Additive Manufacturing for Healthcare at AU
-- 🌍 Volunteer Educator at Khoj Museum — 30 hrs of interactive sessions for 40+ children
-
----
-
-## 💬 Let's Talk
-
-Interested in LLMs, RAG systems, data science, or building things that actually matter in education and beyond.
-
-**[LinkedIn](https://www.linkedin.com/in/saumyashah18)** · **[saumyaaashah.18@gmail.com](mailto:saumyaaashah.18@gmail.com)**
-
----
-
-<div align="center">
-
-*"Ship real things. Learn from them. Build better."*
-
-</div>
-
